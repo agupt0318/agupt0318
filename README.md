@@ -1,6 +1,6 @@
 # Anant Gupta
 
-I’m a Cornell student interested in the overlap between software, robotics, embedded systems, and applied machine learning. I like building systems that connect code to the physical world, from perception pipelines and hardware workflows to tools that make engineering iteration faster.
+I’m a Cornell student interested in software, robotics, embedded systems, and applied machine learning. I like building systems that connect code to the physical world, from perception pipelines and hardware workflows to tools that make engineering iteration faster.
 
 ## Current focus
 
@@ -24,7 +24,3 @@ A TypeScript frontend prototype for a posture tracking application.
 ## Background
 
 I’m studying computer science and electrical and computer engineering at Cornell. I’m especially interested in projects where engineering constraints matter, including robotics, perception, embedded systems, and developer tools.
-
-## Links
-
-- GitHub: @agupt0318

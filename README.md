@@ -19,7 +19,7 @@ Python tools for experimenting with ZED stereo camera depth, point-cloud capture
 A React, Vite, and Supabase app for tracking short build cycles, daily check-ins, experiments, streaks, and progress analytics.
 
 ### Posture Tracker App
-A TypeScript frontend prototype for a posture tracking application.
+A TypeScript frontend prototype for a posture tracking application. (with a real-life physical correcting mechanism)
 
 ## Background
 

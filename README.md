@@ -1,30 +1,25 @@
 # Anant Gupta
 
-Hi, I'm Anant. I'm a CS and ECE student at Cornell, and I like building systems that connect code to the physical world, from bare-metal operating systems and GPU kernels to robotics planners and perception pipelines. I care most about the projects where the engineering constraints are real: memory that has to be exact, hardware that has to boot, latency that has to hold.
+I'm a computer science student at Cornell who builds systems at the hardware-software boundary. I currently lead autonomy development for Cornell Mars Rover and work on CPU/GPU execution with the [Capra Lab](https://capra.cs.cornell.edu/). Previously, I shipped embedded Linux and edge-ML work at Device.io for a 3,000-device production run.
 
-I'm looking for software and systems internships across systems programming, ML infrastructure, robotics, and embedded.
+[Portfolio](https://agupt0318.netlify.app/) | [LinkedIn](https://linkedin.com/in/anant0/)
 
-## what i've been building
+## Selected work
 
-**[arm64-kernel](https://github.com/agupt0318/arm64-kernel)**
-A bare-metal ARM64 operating system I wrote from scratch in C and assembly, with no libc and no vendor SDK. It boots on QEMU and the Raspberry Pi 3 and takes itself all the way to user mode: virtual memory, a preemptive scheduler, syscalls, and a shell that runs its own programs at EL0. Nineteen milestones, each one proven before I moved to the next.
+- **[arm64-kernel](https://github.com/agupt0318/arm64-kernel)**: a bare-metal ARM64 operating system in C and assembly with virtual memory, EL0 processes, syscalls, a preemptive scheduler, a shell, and four-core bring-up across QEMU's `virt` and `raspi3b` targets.
+- **[wirebus](https://github.com/agupt0318/wirebus)**: a C++23 TCP publish/subscribe broker with wait-free SPSC queues, topic-sharded workers, an 84 us p99 end-to-end latency, and sanitizer-backed delivery tests.
+- **[flash-attention-cuda](https://github.com/agupt0318/flash-attention-cuda)**: FlashAttention implemented from scratch in CUDA, using about 32x less memory and running 1.7x faster than standard attention on a T4 at sequence length 4096.
+- **[slangtoy](https://github.com/agupt0318/slangtoy)**: a browser playground for Slang shaders with WebGPU rendering and a 17 KB fallback compiler verified pixel-for-pixel against the official 9.7 MB compiler.
+- **[RC-8](https://github.com/agupt0318/rc8)**: a deterministic fantasy console with a C virtual machine, a Rust compiler, a custom bytecode ISA, and a browser port tested frame-for-frame against the native runtime.
+- **[LattPath](https://github.com/agupt0318/LattPath)**: a C++17 state-lattice planner with heading-aware motion primitives, OpenStreetMap inputs, and browser visualizations for single- and multi-agent routes.
 
-**[flash-attention-cuda](https://github.com/agupt0318/flash-attention-cuda)**
-The FlashAttention algorithm built from scratch as a fp32 CUDA kernel, tiled through on-chip SRAM so the N×N score matrix never touches HBM. I validated the math on CPU first, then on a Colab T4: exact to about 1e-7, 1.75× faster than naive attention at N=4096 while using 32× less memory. It ships with a Triton version and a one-click Colab notebook.
+## Current work
 
-**[LattPath](https://github.com/agupt0318/LattPath)**
-A C++17 state-lattice path planner for driving, with heading-aware motion primitives, an OpenStreetMap city builder, and browser visualizers. On the dense benchmark it expands far fewer states than A* and Dijkstra, and a cooperative multi-agent mode clears a Midtown Manhattan slice with zero execution-time conflicts.
+- Owning mission, perception, navigation safety, and testing for the Cornell Mars Rover autonomy subsystem.
+- Building explicit CPU/GPU dependency handoffs for VDCores on NVIDIA GH200 systems with the Capra Lab.
+- Contributing `ros2_control` work for omnidirectional drones with Cornell's [GeoDesiC Lab](https://geodesic.mae.cornell.edu/).
+- Studying compositional instruction grounding in vision-language-action models in **[Where Does Language Die?](https://github.com/agupt0318/vla-where-does-language-die)**.
 
-**[DepthPerceptionZed](https://github.com/agupt0318/DepthPerceptionZed)**
-Python tooling for ZED stereo depth and point-cloud capture on Jetson, with a macOS OpenCV fallback for development and a headless mode for streaming over SSH.
+## Tools
 
-**[project_tracker](https://github.com/agupt0318/project_tracker)**
-A React, Vite, and Supabase app I built to keep my own engineering momentum: daily check-ins, experiment logs, streaks, and progress analytics.
-
-## what i work with
-
-C, C++, CUDA, Python, and TypeScript/React. Bare-metal and systems programming, GPU kernels, robotics and motion planning, computer vision, and full-stack tooling. I also keep a [competitive-programming](https://github.com/agupt0318/competitive-programming) repo for algorithms practice.
-
-## background
-
-I'm studying computer science and electrical and computer engineering at Cornell. The through-line in what I build is the hardware-software boundary: getting real silicon, real GPUs, and real vehicles to do something correct and fast.
+C, C++, Python, Go, TypeScript, Rust, CUDA, and ARM64 assembly. I work mostly on operating systems, embedded Linux, GPU systems, robotics autonomy, networking, and developer infrastructure.
